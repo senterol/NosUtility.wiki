@@ -1,54 +1,61 @@
-Original structure:
+# Original structure:
 
-VNUM 0
+### VNUM 0
 
-NAME ztsXe
+### NAME ztsXe
 
-GROUP 0 0
+### GROUP 0 0
 
-STYLE 0 0 0 0 0
+### STYLE 0 0 0 0 0
 
-EFFECT 0 0
+### EFFECT 0 0
 
-TIME 0 0
+### TIME 0 0
 
-1ST 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+### 1ST 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 
-2ST 0 0 0 0 0 0 0 0 0 0 0 0
+### 2ST 0 0 0 0 0 0 0 0 0 0 0 0
 
-LAST 0 0
-DESC ztsXe
+### LAST 0 0
 
-Structure analyzed:
+### DESC ztsXe
 
-VNUM -> CardId / Buff VNum
+***
 
-NAME Card/Buff Name
+# Structure analyzed:
 
-GROUP BuffGroup Level
+### VNUM -> CardId / Buff VNum
 
-STYLE BuffEffectType BuffType 0* SendBuffEffect Rank**
+### NAME Card/Buff Name
 
-EFFECT GraphicEffect IconId
+### GROUP BuffGroup Level
 
-TIME Duration Delay
+### STYLE BuffEffectType BuffType 0* SendBuffEffect Rank**
 
-1ST CardType BCardSubType 0* ThirdData FirstData SecondData CardType BCardSubType 0* ThirdData FirstData SecondData CardType BCardSubType 0* ThirdData FirstData SecondData
+### EFFECT GraphicEffect IconId
 
-2ST BCardType BCardSubType 0* ThirdData FirstData SecondData BCardType BCardSubType 0* ThirdData FirstData SecondData
+### TIME Duration Delay
 
-LAST TimeoutBuff TimeoutBuffChance
+### 1ST CardType BCardSubType 0* ThirdData FirstData SecondData CardType BCardSubType 0* ThirdData FirstData SecondData CardType BCardSubType 0* ThirdData FirstData SecondData
 
-DESC Card/Buff Description
+### 2ST BCardType BCardSubType 0* ThirdData FirstData SecondData BCardType BCardSubType 0* ThirdData FirstData SecondData
 
-* -> This value is always 0
+### LAST TimeoutBuff TimeoutBuffChance
 
-** -> This value is used for Buff that have different level. F, E, D, C ~
+### DESC Card/Buff Description
 
-More Detail:
+***
 
-In 1ST and 2ST, the FirstData and the SecondData (values) must be multiplied by 4. Therefore, if we want to say "20" in the description, 80 must be entered here
+## * -> This value is always 0
 
-IsLevelDivided = FirstData value +2
+## ** -> This value is used for Buff that have different level. F, E, D, C ~
 
-IsLevelScaled = FirstData value +1
+***
+
+# More Detail:
+
+## In 1ST and 2ST, the FirstData and the SecondData (values) must be multiplied by 4. Therefore, if we want to say "20" in the description, 80 must be entered here
+
+## IsLevelDivided = FirstData value +2
+
+## IsLevelScaled = FirstData value +1
